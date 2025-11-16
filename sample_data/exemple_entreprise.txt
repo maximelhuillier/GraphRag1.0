@@ -1,0 +1,101 @@
+RAPPORT D'ACTIVITÉ - TECH INNOVATE SAS
+
+=== PRÉSENTATION DE L'ENTREPRISE ===
+
+Tech Innovate SAS est une entreprise française spécialisée dans le développement de solutions d'intelligence artificielle pour le secteur industriel. Fondée en 2018 par Marie Dubois et Thomas Laurent, l'entreprise compte aujourd'hui 150 collaborateurs répartis sur trois sites : Paris, Lyon et Toulouse.
+
+=== DIRECTION EXÉCUTIVE ===
+
+Marie Dubois occupe le poste de CEO et supervise la stratégie globale de l'entreprise.
+Thomas Laurent est CTO et dirige l'ensemble des équipes techniques.
+Sophie Martin, CFO, gère les finances et les opérations.
+Pierre Durand, Head of Sales, pilote l'équipe commerciale de 25 personnes.
+
+=== DÉPARTEMENTS ===
+
+Le département R&D, dirigé par Dr. Claire Lefebvre, emploie 60 chercheurs et ingénieurs.
+L'équipe Data Science, sous la responsabilité d'Antoine Mercier, développe des modèles de machine learning.
+Le département IT, géré par Lucas Bernard, assure l'infrastructure technique.
+L'équipe Product, menée par Emma Rousseau, définit la roadmap produit.
+
+=== TECHNOLOGIES UTILISÉES ===
+
+Nos équipes utilisent principalement Python comme langage de programmation.
+TensorFlow et PyTorch sont nos frameworks de deep learning privilégiés.
+Nous déployons nos solutions sur AWS et Google Cloud Platform.
+Notre stack comprend également Kubernetes pour l'orchestration des conteneurs.
+Les bases de données utilisées incluent PostgreSQL, MongoDB et Neo4j pour le graphe.
+
+=== PRODUITS ET SERVICES ===
+
+AutoML Platform : Notre plateforme d'automatisation du machine learning permet aux entreprises de créer des modèles sans expertise technique approfondie.
+
+Vision AI : Solution de computer vision pour la détection de défauts en production industrielle.
+
+Predictive Maintenance : Système de maintenance prédictive utilisant l'IoT et le machine learning pour anticiper les pannes.
+
+NLP Suite : Ensemble d'outils de traitement du langage naturel pour l'analyse de documents.
+
+=== CLIENTS PRINCIPAUX ===
+
+Renault : Utilise notre solution de maintenance prédictive sur ses chaînes de production.
+Total Energies : Déploie Vision AI pour l'inspection de ses installations.
+SNCF : Implémente notre solution de NLP pour analyser les retours clients.
+Airbus : Partenaire pour des projets de recherche en IA appliquée à l'aéronautique.
+Schneider Electric : Client de notre plateforme AutoML.
+
+=== PARTENARIATS ===
+
+L'entreprise collabore étroitement avec l'École Polytechnique pour la recherche fondamentale.
+Un partenariat existe avec l'INRIA pour les projets d'IA explicable.
+Tech Innovate est membre du French Tech 120 et de Hub France IA.
+Collaboration avec Microsoft pour l'intégration Azure dans nos solutions.
+
+=== PROJETS EN COURS ===
+
+Projet Quantum : Exploration de l'apprentissage quantique en partenariat avec le CEA.
+Initiative Green AI : Développement d'algorithmes moins gourmands en énergie.
+Programme Open Source : Contribution à des projets open source de ML.
+Formation Continue : Programme de formation interne sur les dernières avancées en IA.
+
+=== CHIFFRES CLÉS 2023 ===
+
+Chiffre d'affaires : 25 millions d'euros
+Croissance : +45% par rapport à 2022
+Nombre de clients : 85 entreprises
+Taux de satisfaction client : 92%
+Investissement R&D : 30% du CA
+Nombre de brevets déposés : 12
+
+=== OBJECTIFS 2024 ===
+
+Atteindre 35 millions d'euros de chiffre d'affaires
+Recruter 50 nouveaux collaborateurs
+Ouvrir un bureau à Berlin pour l'expansion européenne
+Lancer deux nouveaux produits basés sur le LLM
+Obtenir la certification ISO 27001 pour la sécurité des données
+
+=== RESPONSABILITÉ SOCIALE ===
+
+Tech Innovate s'engage pour la diversité avec 40% de femmes dans les équipes techniques.
+L'entreprise a obtenu le label "Great Place to Work" en 2023.
+Un programme de mentorat existe pour accompagner les jeunes talents.
+Engagement pour la neutralité carbone d'ici 2025.
+Partenariat avec des associations pour promouvoir l'éducation à l'IA.
+
+=== INNOVATIONS RÉCENTES ===
+
+Développement d'un système de détection d'anomalies en temps réel utilisant le streaming de données.
+Création d'un framework propriétaire pour l'entraînement distribué de modèles.
+Implémentation de techniques de federated learning pour respecter la confidentialité des données.
+Utilisation de GPT-4 pour générer automatiquement de la documentation technique.
+
+=== ÉCOSYSTÈME TECHNOLOGIQUE ===
+
+L'infrastructure repose sur une architecture microservices.
+Utilisation intensive de Docker et Kubernetes pour le déploiement.
+MLflow pour le tracking des expérimentations machine learning.
+Airflow pour l'orchestration des pipelines de données.
+Prometheus et Grafana pour le monitoring des systèmes.
+
+Cette entreprise représente un acteur majeur de l'IA en France, combinant innovation technologique, excellence opérationnelle et responsabilité sociale.

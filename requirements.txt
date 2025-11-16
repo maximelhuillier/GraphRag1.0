@@ -1,0 +1,35 @@
+# Web Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+
+# GraphRAG - Microsoft Implementation
+graphrag==0.3.0
+
+# AI/ML Dependencies
+openai==1.12.0
+tiktoken==0.5.2
+nltk==3.8.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+pyarrow==14.0.2
+
+# Graph Processing
+networkx==3.2.1
+
+# Storage
+aiosqlite==0.19.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+tenacity==8.2.3
+aiofiles==23.2.1
+
+# Progress bars
+tqdm==4.66.1
+
+# JSON handling
+jsonschema==4.20.0

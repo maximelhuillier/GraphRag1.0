@@ -1,0 +1,52 @@
+# GraphRAG Configuration File
+# Ce fichier configure les paramètres de GraphRAG
+
+# Processing Settings
+processing:
+  chunk_size: 1200
+  chunk_overlap: 100
+  max_concurrent_requests: 5
+  batch_size: 10
+
+# LLM Settings
+llm:
+  model: "gpt-3.5-turbo"
+  max_tokens: 500
+  temperature: 0.7
+  top_p: 1.0
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+
+# Embedding Settings
+embeddings:
+  model: "text-embedding-ada-002"
+  batch_size: 16
+  max_tokens: 8191
+
+# Graph Settings
+graph:
+  min_entity_frequency: 2
+  min_relationship_weight: 0.1
+  max_entities_per_document: 50
+  enable_entity_extraction: true
+  enable_relationship_extraction: true
+
+# Storage Settings
+storage:
+  cache_enabled: true
+  cache_ttl: 3600
+  output_format: "json"
+  save_intermediate_results: true
+
+# UI Settings
+ui:
+  max_file_size_mb: 100
+  allowed_file_extensions:
+    - txt
+    - pdf
+    - docx
+    - csv
+    - json
+    - md
+  graph_layout: "cose"
+  max_chat_history: 50
